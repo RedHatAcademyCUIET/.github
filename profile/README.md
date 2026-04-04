@@ -17,9 +17,9 @@ We believe in learning by doing. Every member contributes real code, writes real
 ### 🏗️ Club Management System (CMS)
 A full-stack web application to manage all internal club operations — member management, task assignment, attendance tracking, announcements, and dashboards.
 
-- **Frontend:** [`cms-frontend`](https://github.com/RedHatAcademyCUIET/cms-frontend) — React.js
-- **Backend:** [`cms-backend`](https://github.com/RedHatAcademyCUIET/cms-backend) — Node.js + Express.js + MongoDB
-- **Docs:** [`cms-docs`](https://github.com/RedHatAcademyCUIET/cms-docs) — SRS, system design, API docs
+- **Frontend:** [`Red-Hat-Organization-Frontend`](https://github.com/RedHatAcademyCUIET/Red-Hat-Organization-Frontend) — React.js
+- **Backend:** [`Red-Hat-Organization-backend`](https://github.com/RedHatAcademyCUIET/Red-Hat-Organization-backend) — Node.js + Express.js + MongoDB
+- **Docs:** [`Red-Hat-Organization-docs`]([https://github.com/RedHatAcademyCUIET/cms-docs](https://github.com/RedHatAcademyCUIET/Red-Hat-Organization-docs)) — SRS, system design, API docs
 
 ---
 
@@ -48,5 +48,4 @@ A full-stack web application to manage all internal club operations — member m
 ## Connect With Us
 
 - 📧 Email: redhatacademy@cuiet.in
-- 💬 Discord: [Join our server](#)
 - 🐙 GitHub: [github.com/RedHatAcademyCUIET](https://github.com/RedHatAcademyCUIET)
