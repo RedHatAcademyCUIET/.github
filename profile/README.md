@@ -19,7 +19,7 @@ A full-stack web application to manage all internal club operations — member m
 
 - **Frontend:** [`Red-Hat-Organization-Frontend`](https://github.com/RedHatAcademyCUIET/Red-Hat-Organization-Frontend) — React.js
 - **Backend:** [`Red-Hat-Organization-backend`](https://github.com/RedHatAcademyCUIET/Red-Hat-Organization-backend) — Node.js + Express.js + MongoDB
-- **Docs:** [`Red-Hat-Organization-docs`]([https://github.com/RedHatAcademyCUIET/cms-docs](https://github.com/RedHatAcademyCUIET/Red-Hat-Organization-docs)) — SRS, system design, API docs
+- **Docs:** [`Red-Hat-Organization-docs`](https://github.com/RedHatAcademyCUIET/Red-Hat-Organization-docs) — SRS, system design, API docs
 
 ---
 
