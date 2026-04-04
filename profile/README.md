@@ -38,7 +38,7 @@ A full-stack web application to manage all internal club operations — member m
 
 ## How to Contribute
 
-1. Read our [Contribution Guidelines](https://github.com/RedHatAcademyCUIET/community-guidelines)
+1. Read our [Contribution Guidelines](https://github.com/RedHatAcademyCUIET/Red-Hat-Organization-Community-Guidelines)
 2. Fork the repository you want to contribute to
 3. Create a branch, write great code, raise a PR
 4. Your Team Head reviews — Admin merges
