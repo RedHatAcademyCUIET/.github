@@ -6,7 +6,7 @@
 
 ## Who We Are
 
-Red Hat Academy CUIET is the official open source club of Chandigarh University Institute of Engineering and Technology. We are a community of CSE students building real projects together — projects that align with our curriculum and prepare us for the industry.
+Red Hat Academy CUIET is the official open source club of Chitkara University . We are a community of CSE students building real projects together — projects that align with our curriculum and prepare us for the industry.
 
 We believe in learning by doing. Every member contributes real code, writes real documentation, and follows real open source practices from day one.
 
